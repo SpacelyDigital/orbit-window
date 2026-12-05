@@ -5506,7 +5506,7 @@ window.ORBIT_LIVE_QR = "data:image/gif;base64,R0lGODdh9gD2AIAAAAAAAP///ywAAAAA9g
         else if (activeStates.has(next) && (next !== status || code === 'autoplay')) {
           if ((next === 'ready' && request.playbackConfirmed) || (next === 'opened' && status !== 'loading')) return;
           if (next === 'playing' || next === 'paused') request.playbackConfirmed = true;
-          if (request.playbackConfirmed || next === 'opened' || code === 'autoplay') cancelWatchdog(request);
+          if (request.playbackConfirmed || next === 'opened' || code === 'autoplay' || code === 'player-ready') cancelWatchdog(request);
           publish(next, code);
         }
       }
@@ -5602,7 +5602,8 @@ window.ORBIT_LIVE_QR = "data:image/gif;base64,R0lGODdh9gD2AIAAAAAAAP///ywAAAAA9g
           surface.append(frame);
           player = new YT.Player(frame, {
             events: {
-              onReady: () => emit('ready'),
+              // YouTube may show a preroll or wait for input in its own player.
+              onReady: () => emit('ready', 'player-ready'),
               onAutoplayBlocked: () => emit('ready', 'autoplay'),
               onStateChange: ({ data }) => emit(playerStates[data]),
               onError: ({ data }) => emit('failed', data),
