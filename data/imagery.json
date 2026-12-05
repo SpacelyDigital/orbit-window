@@ -1,0 +1,44 @@
+[
+  {
+    "id": "earth-day",
+    "file": "earth-day.jpg",
+    "title": "Earth in daylight",
+    "credit": "Made with Natural Earth",
+    "url": "https://www.naturalearthdata.com/downloads/50m-natural-earth-2/50m-natural-earth-ii-with-shaded-relief-and-water/"
+  },
+  {
+    "id": "earth-night",
+    "file": "earth-night.jpg",
+    "title": "Earth at night, 2016",
+    "credit": "NASA Earth Observatory / Suomi NPP VIIRS",
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/"
+  },
+  {
+    "id": "station",
+    "file": "station.jpg",
+    "title": "The station from Atlantis",
+    "credit": "NASA",
+    "url": "https://images.nasa.gov/details/s135e011814"
+  },
+  {
+    "id": "cupola",
+    "file": "cupola.jpg",
+    "title": "Polynesia through the cupola",
+    "credit": "NASA",
+    "url": "https://www.nasa.gov/image-article/view-from-stations-cupola/"
+  },
+  {
+    "id": "aurora",
+    "file": "aurora.jpg",
+    "title": "Aurora over the Indian Ocean",
+    "credit": "NASA / Nichole Ayers",
+    "url": "https://www.nasa.gov/image-article/aurora-australis-6/"
+  },
+  {
+    "id": "earth-horizon",
+    "file": "earth-horizon.jpg",
+    "title": "Orbital sunrise over Indonesia",
+    "credit": "NASA",
+    "url": "https://www.nasa.gov/image-article/suns-first-rays-peek-above-earths-limb/"
+  }
+]
